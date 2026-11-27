@@ -58,47 +58,41 @@ Toolset to be adjusted to match actual usage.
 
 Review the network, web security controls, DNS configuration and authentication behavior. Record only verified observations.
 
-<details>
-<summary><b>📸 Evidence 01 — Network and service assessment</b></summary>
-<br>
-<img src="Evidence/01-nmap.png" width="900" alt="Network and service assessment" />
-<p><i>Figure 01 — Network and service assessment</i></p>
-</details>
+### 📸 Evidence 01 — Network and service assessment
 
-<details>
-<summary><b>📸 Evidence 02 — HTTP headers and WAF observations</b></summary>
-<br>
-<img src="Evidence/02-curl-wafw00f.png" width="900" alt="HTTP headers and WAF observations" />
-<p><i>Figure 02 — HTTP headers and WAF observations</i></p>
-</details>
+![Network and service assessment](Evidence/01-nmap.png)
 
-<details>
-<summary><b>📸 Evidence 03 — DNS lookup evidence</b></summary>
-<br>
-<img src="Evidence/03-nslookup-dig.png" width="900" alt="DNS lookup evidence" />
-<p><i>Figure 03 — DNS lookup evidence</i></p>
-</details>
+*Figure 01 — Network and service assessment*
 
-<details>
-<summary><b>📸 Evidence 04 — DNS enumeration evidence</b></summary>
-<br>
-<img src="Evidence/04-dnsrecon.png" width="900" alt="DNS enumeration evidence" />
-<p><i>Figure 04 — DNS enumeration evidence</i></p>
-</details>
+### 📸 Evidence 02 — HTTP headers and WAF observations
 
-<details>
-<summary><b>📸 Evidence 05 — Authentication security assessment</b></summary>
-<br>
-<img src="Evidence/05-patient-login.png" width="900" alt="Authentication security assessment" />
-<p><i>Figure 05 — Authentication security assessment</i></p>
-</details>
+![HTTP headers and WAF observations](Evidence/02-curl-wafw00f.png)
 
-<details>
-<summary><b>📸 Evidence 06 — Access-control validation using sanitized evidence</b></summary>
-<br>
-<img src="Evidence/06-lab-reports.png" width="900" alt="Access-control validation using sanitized evidence" />
-<p><i>Figure 06 — Access-control validation using sanitized evidence</i></p>
-</details>
+*Figure 02 — HTTP headers and WAF observations*
+
+### 📸 Evidence 03 — DNS lookup evidence
+
+![DNS lookup evidence](Evidence/03-nslookup-dig.png)
+
+*Figure 03 — DNS lookup evidence*
+
+### 📸 Evidence 04 — DNS enumeration evidence
+
+![DNS enumeration evidence](Evidence/04-dnsrecon.png)
+
+*Figure 04 — DNS enumeration evidence*
+
+### 📸 Evidence 05 — Authentication security assessment
+
+![Authentication security assessment](Evidence/05-patient-login.png)
+
+*Figure 05 — Authentication security assessment*
+
+### 📸 Evidence 06 — Access-control validation using sanitized evidence
+
+![Access-control validation using sanitized evidence](Evidence/06-lab-reports.png)
+
+*Figure 06 — Access-control validation using sanitized evidence*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7209b7,100:e63946&height=4" />
 
@@ -106,47 +100,41 @@ Review the network, web security controls, DNS configuration and authentication 
 
 Evaluate password protection using approved test documents. Record whether document protection meets the expected security standard.
 
-<details>
-<summary><b>📸 Evidence 07 — Document 1 password protection assessment</b></summary>
-<br>
-<img src="Evidence/07-pdf1-password.png" width="900" alt="Document 1 password protection assessment" />
-<p><i>Figure 07 — Document 1 password protection assessment</i></p>
-</details>
+### 📸 Evidence 07 — Document 1 password protection assessment
 
-<details>
-<summary><b>📸 Evidence 08 — Document 2 password protection assessment</b></summary>
-<br>
-<img src="Evidence/08-pdf2-password.png" width="900" alt="Document 2 password protection assessment" />
-<p><i>Figure 08 — Document 2 password protection assessment</i></p>
-</details>
+![Document 1 password protection assessment](Evidence/07-pdf1-password.png)
 
-<details>
-<summary><b>📸 Evidence 09 — Document 3 password protection assessment</b></summary>
-<br>
-<img src="Evidence/09-pdf3-password.png" width="900" alt="Document 3 password protection assessment" />
-<p><i>Figure 09 — Document 3 password protection assessment</i></p>
-</details>
+*Figure 07 — Document 1 password protection assessment*
 
-<details>
-<summary><b>📸 Evidence 10 — Document 1 sanitized validation</b></summary>
-<br>
-<img src="Evidence/10-patient-report1.png" width="900" alt="Document 1 sanitized validation" />
-<p><i>Figure 10 — Document 1 sanitized validation</i></p>
-</details>
+### 📸 Evidence 08 — Document 2 password protection assessment
 
-<details>
-<summary><b>📸 Evidence 11 — Document 2 sanitized validation</b></summary>
-<br>
-<img src="Evidence/11-patient-report2.png" width="900" alt="Document 2 sanitized validation" />
-<p><i>Figure 11 — Document 2 sanitized validation</i></p>
-</details>
+![Document 2 password protection assessment](Evidence/08-pdf2-password.png)
 
-<details>
-<summary><b>📸 Evidence 12 — Document 3 sanitized validation</b></summary>
-<br>
-<img src="Evidence/12-patient-report3.png" width="900" alt="Document 3 sanitized validation" />
-<p><i>Figure 12 — Document 3 sanitized validation</i></p>
-</details>
+*Figure 08 — Document 2 password protection assessment*
+
+### 📸 Evidence 09 — Document 3 password protection assessment
+
+![Document 3 password protection assessment](Evidence/09-pdf3-password.png)
+
+*Figure 09 — Document 3 password protection assessment*
+
+### 📸 Evidence 10 — Document 1 sanitized validation
+
+![Document 1 sanitized validation](Evidence/10-patient-report1.png)
+
+*Figure 10 — Document 1 sanitized validation*
+
+### 📸 Evidence 11 — Document 2 sanitized validation
+
+![Document 2 sanitized validation](Evidence/11-patient-report2.png)
+
+*Figure 11 — Document 2 sanitized validation*
+
+### 📸 Evidence 12 — Document 3 sanitized validation
+
+![Document 3 sanitized validation](Evidence/12-patient-report3.png)
+
+*Figure 12 — Document 3 sanitized validation*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7209b7,100:e63946&height=4" />
 
@@ -154,33 +142,29 @@ Evaluate password protection using approved test documents. Record whether docum
 
 Assess whether sensitive resources are properly restricted. Document the existence of exposure without publishing confidential records.
 
-<details>
-<summary><b>📸 Evidence 13 — Crawler directives assessment</b></summary>
-<br>
-<img src="Evidence/13-robots.png" width="900" alt="Crawler directives assessment" />
-<p><i>Figure 13 — Crawler directives assessment</i></p>
-</details>
+### 📸 Evidence 13 — Crawler directives assessment
 
-<details>
-<summary><b>📸 Evidence 14 — Server configuration observation</b></summary>
-<br>
-<img src="Evidence/14-server-path.png" width="900" alt="Server configuration observation" />
-<p><i>Figure 14 — Server configuration observation</i></p>
-</details>
+![Crawler directives assessment](Evidence/13-robots.png)
 
-<details>
-<summary><b>📸 Evidence 15 — Staff data exposure — redacted evidence</b></summary>
-<br>
-<img src="Evidence/15-staff-records.png" width="900" alt="Staff data exposure — redacted evidence" />
-<p><i>Figure 15 — Staff data exposure — redacted evidence</i></p>
-</details>
+*Figure 13 — Crawler directives assessment*
 
-<details>
-<summary><b>📸 Evidence 16 — Shareholder data exposure — redacted evidence</b></summary>
-<br>
-<img src="Evidence/16-shareholder-records.png" width="900" alt="Shareholder data exposure — redacted evidence" />
-<p><i>Figure 16 — Shareholder data exposure — redacted evidence</i></p>
-</details>
+### 📸 Evidence 14 — Server configuration observation
+
+![Server configuration observation](Evidence/14-server-path.png)
+
+*Figure 14 — Server configuration observation*
+
+### 📸 Evidence 15 — Staff data exposure — redacted evidence
+
+![Staff data exposure — redacted evidence](Evidence/15-staff-records.png)
+
+*Figure 15 — Staff data exposure — redacted evidence*
+
+### 📸 Evidence 16 — Shareholder data exposure — redacted evidence
+
+![Shareholder data exposure — redacted evidence](Evidence/16-shareholder-records.png)
+
+*Figure 16 — Shareholder data exposure — redacted evidence*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7209b7,100:e63946&height=4" />
 
